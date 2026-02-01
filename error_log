@@ -1,0 +1,59 @@
+[13-Jan-2025 17:04:10 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home2/bryanrdg/public_html/Portafolio/cidproV5/config/Conexion.php:27
+Stack trace:
+#0 /home2/bryanrdg/public_html/Portafolio/cidproV5/modelos/Productos.php(37): ejecutarConsultaSimpleFila()
+#1 /home2/bryanrdg/public_html/Portafolio/cidproV5/controller/producto.php(20): Productos->detalle()
+#2 /home2/bryanrdg/public_html/Portafolio/cidproV5/detail.php(5): fnc_find_producto()
+#3 {main}
+  thrown in /home2/bryanrdg/public_html/Portafolio/cidproV5/config/Conexion.php on line 27
+[13-Jan-2025 17:04:10 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home2/bryanrdg/public_html/Portafolio/cidproV5/config/Conexion.php:27
+Stack trace:
+#0 /home2/bryanrdg/public_html/Portafolio/cidproV5/modelos/Productos.php(37): ejecutarConsultaSimpleFila()
+#1 /home2/bryanrdg/public_html/Portafolio/cidproV5/controller/producto.php(20): Productos->detalle()
+#2 /home2/bryanrdg/public_html/Portafolio/cidproV5/detail.php(5): fnc_find_producto()
+#3 {main}
+  thrown in /home2/bryanrdg/public_html/Portafolio/cidproV5/config/Conexion.php on line 27
+[13-Jan-2025 17:04:11 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home2/bryanrdg/public_html/Portafolio/cidproV5/config/Conexion.php:27
+Stack trace:
+#0 /home2/bryanrdg/public_html/Portafolio/cidproV5/modelos/Productos.php(37): ejecutarConsultaSimpleFila()
+#1 /home2/bryanrdg/public_html/Portafolio/cidproV5/controller/producto.php(20): Productos->detalle()
+#2 /home2/bryanrdg/public_html/Portafolio/cidproV5/detail.php(5): fnc_find_producto()
+#3 {main}
+  thrown in /home2/bryanrdg/public_html/Portafolio/cidproV5/config/Conexion.php on line 27
+[13-Jan-2025 17:08:06 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home2/bryanrdg/public_html/Portafolio/cidproV5/config/Conexion.php:27
+Stack trace:
+#0 /home2/bryanrdg/public_html/Portafolio/cidproV5/modelos/Productos.php(37): ejecutarConsultaSimpleFila()
+#1 /home2/bryanrdg/public_html/Portafolio/cidproV5/controller/producto.php(20): Productos->detalle()
+#2 /home2/bryanrdg/public_html/Portafolio/cidproV5/detail.php(5): fnc_find_producto()
+#3 {main}
+  thrown in /home2/bryanrdg/public_html/Portafolio/cidproV5/config/Conexion.php on line 27
+[13-Jan-2025 17:08:30 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home2/bryanrdg/public_html/Portafolio/cidproV5/config/Conexion.php:39
+Stack trace:
+#0 /home2/bryanrdg/public_html/Portafolio/cidproV5/modelos/Productos.php(37): ejecutarConsultaSimpleFila()
+#1 /home2/bryanrdg/public_html/Portafolio/cidproV5/controller/producto.php(20): Productos->detalle()
+#2 /home2/bryanrdg/public_html/Portafolio/cidproV5/detail.php(5): fnc_find_producto()
+#3 {main}
+  thrown in /home2/bryanrdg/public_html/Portafolio/cidproV5/config/Conexion.php on line 39
+[13-Jan-2025 17:10:15 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home2/bryanrdg/public_html/Portafolio/cidproV5/config/Conexion.php:39
+Stack trace:
+#0 /home2/bryanrdg/public_html/Portafolio/cidproV5/modelos/Productos.php(37): ejecutarConsultaSimpleFila()
+#1 /home2/bryanrdg/public_html/Portafolio/cidproV5/controller/producto.php(20): Productos->detalle()
+#2 /home2/bryanrdg/public_html/Portafolio/cidproV5/detail.php(5): fnc_find_producto()
+#3 {main}
+  thrown in /home2/bryanrdg/public_html/Portafolio/cidproV5/config/Conexion.php on line 39
+[13-Jan-2025 17:11:41 UTC] PHP Fatal error:  Uncaught Error: Object of class mysqli could not be converted to string in /home2/bryanrdg/public_html/Portafolio/cidproV5/config/Conexion.php:24
+Stack trace:
+#0 /home2/bryanrdg/public_html/Portafolio/cidproV5/modelos/Productos.php(8): require()
+#1 /home2/bryanrdg/public_html/Portafolio/cidproV5/controller/producto.php(12): require_once('/home2/bryanrdg...')
+#2 /home2/bryanrdg/public_html/Portafolio/cidproV5/detail.php(5): fnc_find_producto()
+#3 {main}
+  thrown in /home2/bryanrdg/public_html/Portafolio/cidproV5/config/Conexion.php on line 24
+[13-Jan-2025 17:13:54 UTC] PHP Warning:  Undefined variable $id in /home2/bryanrdg/public_html/Portafolio/cidproV5/detail.php on line 8
+[13-Jan-2025 17:13:54 UTC] PHP Warning:  Trying to access array offset on value of type null in /home2/bryanrdg/public_html/Portafolio/cidproV5/detail.php on line 11
+[13-Jan-2025 17:14:42 UTC] PHP Warning:  Undefined variable $id in /home2/bryanrdg/public_html/Portafolio/cidproV5/detail.php on line 8
+[13-Jan-2025 17:14:42 UTC] PHP Warning:  Trying to access array offset on value of type null in /home2/bryanrdg/public_html/Portafolio/cidproV5/detail.php on line 11
+[13-Jan-2025 17:15:15 UTC] PHP Warning:  Undefined variable $id in /home2/bryanrdg/public_html/Portafolio/cidproV5/detail.php on line 8
+[13-Jan-2025 17:15:15 UTC] PHP Warning:  Trying to access array offset on value of type null in /home2/bryanrdg/public_html/Portafolio/cidproV5/detail.php on line 11
+[13-Jan-2025 17:15:48 UTC] PHP Warning:  Undefined variable $id in /home2/bryanrdg/public_html/Portafolio/cidproV5/detail.php on line 8
+[13-Jan-2025 17:15:48 UTC] PHP Warning:  Trying to access array offset on value of type null in /home2/bryanrdg/public_html/Portafolio/cidproV5/detail.php on line 11
+[13-Jan-2025 17:16:53 UTC] PHP Warning:  Undefined variable $id in /home2/bryanrdg/public_html/Portafolio/cidproV5/detail.php on line 8
+[13-Jan-2025 17:16:53 UTC] PHP Warning:  Trying to access array offset on value of type null in /home2/bryanrdg/public_html/Portafolio/cidproV5/detail.php on line 11
